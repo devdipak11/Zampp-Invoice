@@ -1,0 +1,7 @@
+-r requirements.txt
+reportlab>=4.2
+pillow>=10.4
+numpy>=1.26
+pytest>=8.3
+pytest-asyncio>=0.24
+playwright>=1.47

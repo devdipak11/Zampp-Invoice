@@ -1,0 +1,112 @@
+{
+  "_meta": {
+    "source": "bootstrap",
+    "file": "08_extra_missing_invoice_no.pdf",
+    "note": "Generator ground truth. Replace with a live model reading via --live.",
+    "created_at": "2026-12-03T05:35:22+00:00"
+  },
+  "extraction": {
+    "document_type": "tax_invoice",
+    "vendor": {
+      "name": "Nimbus Cloud Services LLP",
+      "gstin": "29AAQFN7301M1ZO",
+      "address": "4th Floor, Prestige Tech Vista, Outer Ring Road, Bengaluru, Karnataka 560103",
+      "email": "billing@nimbuscloud.example",
+      "phone": "+91 80 4118 2200"
+    },
+    "bill_to": {
+      "name": "Acme Foods Pvt Ltd",
+      "gstin": "06AAJCA3412K1ZU"
+    },
+    "invoice_number": "",
+    "invoice_date": "",
+    "due_date": "",
+    "po_reference": "PO-4511",
+    "currency": "INR",
+    "line_items": [
+      {
+        "description": "Managed backup service, annual subscription",
+        "hsn_sac": "998315",
+        "qty": "1.00",
+        "unit": "year",
+        "unit_price": "36000.00",
+        "amount": "36000.00",
+        "gst_rate": "18.00"
+      }
+    ],
+    "subtotal": "36000.00",
+    "cgst": "0.00",
+    "sgst": "0.00",
+    "igst": "6480.00",
+    "tax_total": "6480.00",
+    "total": "42480.00",
+    "bank": {
+      "account_no": "004105017720",
+      "ifsc": "ICIC0000041",
+      "account_name": "Nimbus Cloud Services LLP"
+    },
+    "notes_on_invoice": "",
+    "field_meta": {
+      "document_type": {
+        "confidence": 1.0,
+        "evidence": "TAX INVOICE",
+        "page": 1
+      },
+      "vendor_name": {
+        "confidence": 1.0,
+        "evidence": "Nimbus Cloud Services LLP",
+        "page": 1
+      },
+      "vendor_gstin": {
+        "confidence": 1.0,
+        "evidence": "29AAQFN7301M1ZO",
+        "page": 1
+      },
+      "invoice_number": {
+        "confidence": 1.0,
+        "evidence": "",
+        "page": 1
+      },
+      "invoice_date": {
+        "confidence": 1.0,
+        "evidence": "",
+        "page": 1
+      },
+      "po_reference": {
+        "confidence": 1.0,
+        "evidence": "PO-4511",
+        "page": 1
+      },
+      "subtotal": {
+        "confidence": 1.0,
+        "evidence": "36,000.00",
+        "page": 1
+      },
+      "tax_total": {
+        "confidence": 1.0,
+        "evidence": "6,480.00",
+        "page": 1
+      },
+      "total": {
+        "confidence": 1.0,
+        "evidence": "42,480.00",
+        "page": 1
+      },
+      "bank_account_no": {
+        "confidence": 1.0,
+        "evidence": "004105017720",
+        "page": 1
+      },
+      "bank_ifsc": {
+        "confidence": 1.0,
+        "evidence": "ICIC0000041",
+        "page": 1
+      },
+      "bill_to_gstin": {
+        "confidence": 1.0,
+        "evidence": "06AAJCA3412K1ZU",
+        "page": 1
+      }
+    }
+  }
+}

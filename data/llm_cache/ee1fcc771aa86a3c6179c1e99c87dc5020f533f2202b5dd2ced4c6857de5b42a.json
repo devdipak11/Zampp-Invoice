@@ -1,0 +1,130 @@
+{
+  "_meta": {
+    "source": "bootstrap",
+    "file": "06_ec3_shree_ganesh_resent_scan.pdf",
+    "note": "Generator ground truth. Replace with a live model reading via --live.",
+    "created_at": "2026-12-03T05:35:22+00:00"
+  },
+  "extraction": {
+    "document_type": "tax_invoice",
+    "vendor": {
+      "name": "Shree Ganesh Packaging Pvt Ltd",
+      "gstin": "27AAKCS4821K1Z0",
+      "address": "Gala 14, Sai Industrial Estate, Bhiwandi, Thane, Maharashtra 421302",
+      "email": "accounts@sgpackaging.example",
+      "phone": "+91 22 2560 1142"
+    },
+    "bill_to": {
+      "name": "Acme Foods Pvt Ltd",
+      "gstin": "06AAJCA3412K1ZU"
+    },
+    "invoice_number": "SGP-26-27-142",
+    "invoice_date": "2026-11-08",
+    "due_date": "2026-12-08",
+    "po_reference": "PO-4501",
+    "currency": "INR",
+    "line_items": [
+      {
+        "description": "Corrugated box 5-ply, 18x12x12 in",
+        "hsn_sac": "4819",
+        "qty": "2000.00",
+        "unit": "nos",
+        "unit_price": "42.50",
+        "amount": "85000.00",
+        "gst_rate": "18.00"
+      },
+      {
+        "description": "BOPP tape 48 mm x 65 m, brown",
+        "hsn_sac": "3919",
+        "qty": "500.00",
+        "unit": "rolls",
+        "unit_price": "38.00",
+        "amount": "19000.00",
+        "gst_rate": "18.00"
+      },
+      {
+        "description": "Stretch film 23 micron, 500 mm",
+        "hsn_sac": "3920",
+        "qty": "120.00",
+        "unit": "rolls",
+        "unit_price": "410.00",
+        "amount": "49200.00",
+        "gst_rate": "18.00"
+      }
+    ],
+    "subtotal": "153200.00",
+    "cgst": "0.00",
+    "sgst": "0.00",
+    "igst": "27576.00",
+    "tax_total": "27576.00",
+    "total": "180776.00",
+    "bank": {
+      "account_no": "50200048213371",
+      "ifsc": "HDFC0001892",
+      "account_name": "Shree Ganesh Packaging Pvt Ltd"
+    },
+    "notes_on_invoice": "",
+    "field_meta": {
+      "document_type": {
+        "confidence": 1.0,
+        "evidence": "TAX INVOICE",
+        "page": 1
+      },
+      "vendor_name": {
+        "confidence": 1.0,
+        "evidence": "Shree Ganesh Packaging Pvt Ltd",
+        "page": 1
+      },
+      "vendor_gstin": {
+        "confidence": 1.0,
+        "evidence": "27AAKCS4821K1Z0",
+        "page": 1
+      },
+      "invoice_number": {
+        "confidence": 1.0,
+        "evidence": "SGP-26-27-142",
+        "page": 1
+      },
+      "invoice_date": {
+        "confidence": 1.0,
+        "evidence": "08-Nov-2026",
+        "page": 1
+      },
+      "po_reference": {
+        "confidence": 1.0,
+        "evidence": "PO-4501",
+        "page": 1
+      },
+      "subtotal": {
+        "confidence": 1.0,
+        "evidence": "1,53,200.00",
+        "page": 1
+      },
+      "tax_total": {
+        "confidence": 1.0,
+        "evidence": "27,576.00",
+        "page": 1
+      },
+      "total": {
+        "confidence": 1.0,
+        "evidence": "1,80,776.00",
+        "page": 1
+      },
+      "bank_account_no": {
+        "confidence": 1.0,
+        "evidence": "50200048213371",
+        "page": 1
+      },
+      "bank_ifsc": {
+        "confidence": 1.0,
+        "evidence": "HDFC0001892",
+        "page": 1
+      },
+      "bill_to_gstin": {
+        "confidence": 1.0,
+        "evidence": "06AAJCA3412K1ZU",
+        "page": 1
+      }
+    }
+  }
+}

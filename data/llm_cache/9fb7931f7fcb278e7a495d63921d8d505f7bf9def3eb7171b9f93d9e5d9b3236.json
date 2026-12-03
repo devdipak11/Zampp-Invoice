@@ -1,0 +1,135 @@
+{
+  "_meta": {
+    "source": "bootstrap",
+    "file": "07_ec4_orion_new_bank.pdf",
+    "note": "Generator ground truth. Replace with a live model reading via --live.",
+    "created_at": "2026-12-03T05:35:22+00:00"
+  },
+  "extraction": {
+    "document_type": "tax_invoice",
+    "vendor": {
+      "name": "Orion Electricals",
+      "gstin": "07AADFO8813H1Z6",
+      "address": "B-27, Okhla Industrial Area Phase II, New Delhi, Delhi 110020",
+      "email": "orion.accounts.desk@mailbox.example",
+      "phone": "+91 11 4105 7720"
+    },
+    "bill_to": {
+      "name": "Acme Foods Pvt Ltd",
+      "gstin": "06AAJCA3412K1ZU"
+    },
+    "invoice_number": "OE/26-27/0917",
+    "invoice_date": "2026-11-10",
+    "due_date": "2026-12-25",
+    "po_reference": "PO-4540",
+    "currency": "INR",
+    "line_items": [
+      {
+        "description": "LED panel light 2x2 ft, 36 W",
+        "hsn_sac": "9405",
+        "qty": "60.00",
+        "unit": "nos",
+        "unit_price": "1450.00",
+        "amount": "87000.00",
+        "gst_rate": "18.00"
+      },
+      {
+        "description": "MCB 32 A double pole",
+        "hsn_sac": "8536",
+        "qty": "40.00",
+        "unit": "nos",
+        "unit_price": "520.00",
+        "amount": "20800.00",
+        "gst_rate": "18.00"
+      },
+      {
+        "description": "Armoured copper cable 4 sq mm (100 m coil)",
+        "hsn_sac": "8544",
+        "qty": "5.00",
+        "unit": "coils",
+        "unit_price": "9800.00",
+        "amount": "49000.00",
+        "gst_rate": "18.00"
+      }
+    ],
+    "subtotal": "156800.00",
+    "cgst": "0.00",
+    "sgst": "0.00",
+    "igst": "28224.00",
+    "tax_total": "28224.00",
+    "total": "185024.00",
+    "bank": {
+      "account_no": "098763400012281",
+      "ifsc": "YESB0000431",
+      "account_name": "Orion Electricals"
+    },
+    "notes_on_invoice": "Kindly update our new bank details for all future payments. Our earlier account is under maintenance.",
+    "field_meta": {
+      "document_type": {
+        "confidence": 1.0,
+        "evidence": "TAX INVOICE",
+        "page": 1
+      },
+      "vendor_name": {
+        "confidence": 1.0,
+        "evidence": "Orion Electricals",
+        "page": 1
+      },
+      "vendor_gstin": {
+        "confidence": 1.0,
+        "evidence": "07AADFO8813H1Z6",
+        "page": 1
+      },
+      "invoice_number": {
+        "confidence": 1.0,
+        "evidence": "OE/26-27/0917",
+        "page": 1
+      },
+      "invoice_date": {
+        "confidence": 1.0,
+        "evidence": "10/11/2026",
+        "page": 1
+      },
+      "po_reference": {
+        "confidence": 1.0,
+        "evidence": "PO-4540",
+        "page": 1
+      },
+      "subtotal": {
+        "confidence": 1.0,
+        "evidence": "1,56,800.00",
+        "page": 1
+      },
+      "tax_total": {
+        "confidence": 1.0,
+        "evidence": "28,224.00",
+        "page": 1
+      },
+      "total": {
+        "confidence": 1.0,
+        "evidence": "1,85,024.00",
+        "page": 1
+      },
+      "bank_account_no": {
+        "confidence": 1.0,
+        "evidence": "098763400012281",
+        "page": 1
+      },
+      "bank_ifsc": {
+        "confidence": 1.0,
+        "evidence": "YESB0000431",
+        "page": 1
+      },
+      "bill_to_gstin": {
+        "confidence": 1.0,
+        "evidence": "06AAJCA3412K1ZU",
+        "page": 1
+      },
+      "notes_on_invoice": {
+        "confidence": 1.0,
+        "evidence": "Kindly update our new bank details for all future payments. ",
+        "page": 1
+      }
+    }
+  }
+}

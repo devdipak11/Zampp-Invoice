@@ -1,0 +1,25 @@
+# Matchbook AP policy. Every threshold the rules use lives here.
+# Changing a value changes the policy version stamped on every new run.
+tolerances:
+  unit_price_pct: 2.0          # line unit price may differ from PO by <=2%...
+  unit_price_abs_inr: 500      # ...or <=Rs 500, whichever is LOWER
+  total_rounding_inr: 1.0      # arithmetic checks allow Rs 1 rounding
+  rounding_note_inr: 5.0       # differences above Rs 1 and up to this are approved with a note
+  po_overbill_pct: 1.0         # cumulative billed may exceed PO total by <=1%
+duplicates:
+  window_days: 30
+  invoice_no_similarity: 85
+extraction:
+  min_field_confidence: 0.80   # below this on a critical field -> NEEDS_REVIEW (field highlighted)
+  max_pages: 5                 # longer documents are read up to this page
+approval:
+  require_po: true             # no PO at all -> NEEDS_REVIEW (never auto-approve PO-less spend)
+  auto_approve_inferred_po: false   # inferred PO is suggested, a human confirms with one click
+  auto_approve_ceiling_inr: 500000  # invoices above Rs 5,00,000 always need a human, even if perfect
+po_inference:
+  min_score: 0.75
+  min_margin: 0.15
+  weights: {amount: 0.5, description: 0.3, date: 0.2}
+vendor_match:
+  name_similarity: 90
+critical_fields: [vendor_name, invoice_number, invoice_date, total]

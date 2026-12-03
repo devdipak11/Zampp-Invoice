@@ -1,0 +1,112 @@
+{
+  "_meta": {
+    "source": "bootstrap",
+    "file": "05_ec2_kaveri_scanned_no_po.pdf",
+    "note": "Generator ground truth. Replace with a live model reading via --live.",
+    "created_at": "2026-12-03T05:35:22+00:00"
+  },
+  "extraction": {
+    "document_type": "tax_invoice",
+    "vendor": {
+      "name": "Kaveri Office Supplies",
+      "gstin": "33ABMPK2219R1ZA",
+      "address": "12 Oppanakara Street, Coimbatore, Tamil Nadu 641001",
+      "email": "kaveri.supplies@kaverioffice.example",
+      "phone": "+91 422 239 1180"
+    },
+    "bill_to": {
+      "name": "Acme Foods Pvt Ltd",
+      "gstin": "06AAJCA3412K1ZU"
+    },
+    "invoice_number": "KOS/482",
+    "invoice_date": "2026-11-18",
+    "due_date": "2026-12-18",
+    "po_reference": "",
+    "currency": "INR",
+    "line_items": [
+      {
+        "description": "Office stationery as per order",
+        "hsn_sac": "4820",
+        "qty": "1.00",
+        "unit": "lot",
+        "unit_price": "24850.00",
+        "amount": "24850.00",
+        "gst_rate": "18.00"
+      }
+    ],
+    "subtotal": "24850.00",
+    "cgst": "0.00",
+    "sgst": "0.00",
+    "igst": "4473.00",
+    "tax_total": "4473.00",
+    "total": "29323.00",
+    "bank": {
+      "account_no": "6091458823",
+      "ifsc": "IDIB000C012",
+      "account_name": "Kaveri Office Supplies"
+    },
+    "notes_on_invoice": "",
+    "field_meta": {
+      "document_type": {
+        "confidence": 1.0,
+        "evidence": "TAX INVOICE",
+        "page": 1
+      },
+      "vendor_name": {
+        "confidence": 1.0,
+        "evidence": "Kaveri Office Supplies",
+        "page": 1
+      },
+      "vendor_gstin": {
+        "confidence": 1.0,
+        "evidence": "33ABMPK2219R1ZA",
+        "page": 1
+      },
+      "invoice_number": {
+        "confidence": 1.0,
+        "evidence": "KOS/482",
+        "page": 1
+      },
+      "invoice_date": {
+        "confidence": 1.0,
+        "evidence": "18.11.2026",
+        "page": 1
+      },
+      "po_reference": {
+        "confidence": 1.0,
+        "evidence": "",
+        "page": 1
+      },
+      "subtotal": {
+        "confidence": 1.0,
+        "evidence": "24,850.00",
+        "page": 1
+      },
+      "tax_total": {
+        "confidence": 1.0,
+        "evidence": "4,473.00",
+        "page": 1
+      },
+      "total": {
+        "confidence": 1.0,
+        "evidence": "29,323.00",
+        "page": 1
+      },
+      "bank_account_no": {
+        "confidence": 1.0,
+        "evidence": "6091458823",
+        "page": 1
+      },
+      "bank_ifsc": {
+        "confidence": 1.0,
+        "evidence": "IDIB000C012",
+        "page": 1
+      },
+      "bill_to_gstin": {
+        "confidence": 1.0,
+        "evidence": "06AAJCA3412K1ZU",
+        "page": 1
+      }
+    }
+  }
+}

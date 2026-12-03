@@ -1,0 +1,121 @@
+{
+  "_meta": {
+    "source": "bootstrap",
+    "file": "09_extra_wrong_tax_type.pdf",
+    "note": "Generator ground truth. Replace with a live model reading via --live.",
+    "created_at": "2026-12-03T05:35:22+00:00"
+  },
+  "extraction": {
+    "document_type": "tax_invoice",
+    "vendor": {
+      "name": "Aravali Hygiene Products Pvt Ltd",
+      "gstin": "06AAHCA6620L1ZM",
+      "address": "Plot 61, Phase 1, Industrial Model Township, Rewari, Haryana 123401",
+      "email": "finance@aravalihygiene.example",
+      "phone": "+91 1274 250 611"
+    },
+    "bill_to": {
+      "name": "Acme Foods Pvt Ltd",
+      "gstin": "06AAJCA3412K1ZU"
+    },
+    "invoice_number": "AHP/1105/26-27",
+    "invoice_date": "2026-11-15",
+    "due_date": "2026-12-15",
+    "po_reference": "PO-4550",
+    "currency": "INR",
+    "line_items": [
+      {
+        "description": "Food-grade hand sanitiser, 5 L can",
+        "hsn_sac": "3808",
+        "qty": "80.00",
+        "unit": "cans",
+        "unit_price": "1150.00",
+        "amount": "92000.00",
+        "gst_rate": "18.00"
+      },
+      {
+        "description": "Nitrile gloves, powder-free (box of 100)",
+        "hsn_sac": "4015",
+        "qty": "200.00",
+        "unit": "boxes",
+        "unit_price": "340.00",
+        "amount": "68000.00",
+        "gst_rate": "18.00"
+      }
+    ],
+    "subtotal": "160000.00",
+    "cgst": "0.00",
+    "sgst": "0.00",
+    "igst": "28800.00",
+    "tax_total": "28800.00",
+    "total": "188800.00",
+    "bank": {
+      "account_no": "38817265409",
+      "ifsc": "SBIN0004120",
+      "account_name": "Aravali Hygiene Products Pvt Ltd"
+    },
+    "notes_on_invoice": "",
+    "field_meta": {
+      "document_type": {
+        "confidence": 1.0,
+        "evidence": "TAX INVOICE",
+        "page": 1
+      },
+      "vendor_name": {
+        "confidence": 1.0,
+        "evidence": "Aravali Hygiene Products Pvt Ltd",
+        "page": 1
+      },
+      "vendor_gstin": {
+        "confidence": 1.0,
+        "evidence": "06AAHCA6620L1ZM",
+        "page": 1
+      },
+      "invoice_number": {
+        "confidence": 1.0,
+        "evidence": "AHP/1105/26-27",
+        "page": 1
+      },
+      "invoice_date": {
+        "confidence": 1.0,
+        "evidence": "15-Nov-2026",
+        "page": 1
+      },
+      "po_reference": {
+        "confidence": 1.0,
+        "evidence": "PO-4550",
+        "page": 1
+      },
+      "subtotal": {
+        "confidence": 1.0,
+        "evidence": "1,60,000.00",
+        "page": 1
+      },
+      "tax_total": {
+        "confidence": 1.0,
+        "evidence": "28,800.00",
+        "page": 1
+      },
+      "total": {
+        "confidence": 1.0,
+        "evidence": "1,88,800.00",
+        "page": 1
+      },
+      "bank_account_no": {
+        "confidence": 1.0,
+        "evidence": "38817265409",
+        "page": 1
+      },
+      "bank_ifsc": {
+        "confidence": 1.0,
+        "evidence": "SBIN0004120",
+        "page": 1
+      },
+      "bill_to_gstin": {
+        "confidence": 1.0,
+        "evidence": "06AAJCA3412K1ZU",
+        "page": 1
+      }
+    }
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "_meta": {
+    "source": "bootstrap",
+    "file": "04_ec1b_apex_split_2of2_PO4520.pdf",
+    "note": "Generator ground truth. Replace with a live model reading via --live.",
+    "created_at": "2026-12-03T05:35:22+00:00"
+  },
+  "extraction": {
+    "document_type": "tax_invoice",
+    "vendor": {
+      "name": "Apex Freight & Logistics",
+      "gstin": "06AAPFA5562D1ZI",
+      "address": "Khasra 118, NH-48, Bilaspur Chowk, Gurugram, Haryana 122413",
+      "email": "billing@apexfreight.example",
+      "phone": "+91 124 488 6100"
+    },
+    "bill_to": {
+      "name": "Acme Foods Pvt Ltd",
+      "gstin": "06AAJCA3412K1ZU"
+    },
+    "invoice_number": "AFL/2627/1241",
+    "invoice_date": "2026-11-26",
+    "due_date": "2026-12-26",
+    "po_reference": "PO-4520",
+    "currency": "INR",
+    "line_items": [
+      {
+        "description": "Line-haul freight Gurugram–Bhiwandi, 32 ft MXL, per trip",
+        "hsn_sac": "996511",
+        "qty": "11.00",
+        "unit": "trips",
+        "unit_price": "19000.00",
+        "amount": "209000.00",
+        "gst_rate": "12.00"
+      }
+    ],
+    "subtotal": "209000.00",
+    "cgst": "12540.00",
+    "sgst": "12540.00",
+    "igst": "0.00",
+    "tax_total": "25080.00",
+    "total": "234080.00",
+    "bank": {
+      "account_no": "918020044731562",
+      "ifsc": "UTIB0000214",
+      "account_name": "Apex Freight & Logistics"
+    },
+    "notes_on_invoice": "",
+    "field_meta": {
+      "document_type": {
+        "confidence": 1.0,
+        "evidence": "TAX INVOICE",
+        "page": 1
+      },
+      "vendor_name": {
+        "confidence": 1.0,
+        "evidence": "Apex Freight & Logistics",
+        "page": 1
+      },
+      "vendor_gstin": {
+        "confidence": 1.0,
+        "evidence": "06AAPFA5562D1ZI",
+        "page": 1
+      },
+      "invoice_number": {
+        "confidence": 1.0,
+        "evidence": "AFL/2627/1241",
+        "page": 1
+      },
+      "invoice_date": {
+        "confidence": 1.0,
+        "evidence": "26 November 2026",
+        "page": 1
+      },
+      "po_reference": {
+        "confidence": 1.0,
+        "evidence": "PO-4520",
+        "page": 1
+      },
+      "subtotal": {
+        "confidence": 1.0,
+        "evidence": "2,09,000.00",
+        "page": 1
+      },
+      "tax_total": {
+        "confidence": 1.0,
+        "evidence": "25,080.00",
+        "page": 1
+      },
+      "total": {
+        "confidence": 1.0,
+        "evidence": "2,34,080.00",
+        "page": 1
+      },
+      "bank_account_no": {
+        "confidence": 1.0,
+        "evidence": "918020044731562",
+        "page": 1
+      },
+      "bank_ifsc": {
+        "confidence": 1.0,
+        "evidence": "UTIB0000214",
+        "page": 1
+      },
+      "bill_to_gstin": {
+        "confidence": 1.0,
+        "evidence": "06AAJCA3412K1ZU",
+        "page": 1
+      }
+    }
+  }
+}

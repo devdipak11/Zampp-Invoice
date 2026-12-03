@@ -1,0 +1,28 @@
+# Render blueprint: one Docker web service. DATABASE_URL points at a Neon Postgres (free tier).
+services:
+  - type: web
+    name: matchbook-ap
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /api/health
+    autoDeploy: true
+    envVars:
+      - key: DATABASE_URL
+        sync: false          # paste the Neon connection string in the dashboard
+      - key: APP_PASSCODE
+        sync: false
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: LLM_MODEL
+        sync: false          # exact current Flash model ID from Google AI Studio
+      - key: LLM_PROVIDER
+        value: gemini
+      - key: LLM_FALLBACK
+        value: none
+      - key: EXTRACTION_MODE
+        value: cache_then_live
+      - key: EXPLAIN_MODE
+        value: llm_then_template
+      - key: UPLOADS_PER_HOUR
+        value: "20"

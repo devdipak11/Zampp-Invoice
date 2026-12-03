@@ -1,0 +1,112 @@
+{
+  "_meta": {
+    "source": "bootstrap",
+    "file": "12_extra_price_variance_ok.pdf",
+    "note": "Generator ground truth. Replace with a live model reading via --live.",
+    "created_at": "2026-12-03T05:35:22+00:00"
+  },
+  "extraction": {
+    "document_type": "tax_invoice",
+    "vendor": {
+      "name": "Shree Ganesh Packaging Pvt Ltd",
+      "gstin": "27AAKCS4821K1Z0",
+      "address": "Gala 14, Sai Industrial Estate, Bhiwandi, Thane, Maharashtra 421302",
+      "email": "accounts@sgpackaging.example",
+      "phone": "+91 22 2560 1142"
+    },
+    "bill_to": {
+      "name": "Acme Foods Pvt Ltd",
+      "gstin": "06AAJCA3412K1ZU"
+    },
+    "invoice_number": "SGP/26-27/0157",
+    "invoice_date": "2026-11-22",
+    "due_date": "2026-12-22",
+    "po_reference": "PO-4502",
+    "currency": "INR",
+    "line_items": [
+      {
+        "description": "Printed laminated pouch 1 kg, 4-colour (pack of 10)",
+        "hsn_sac": "3923",
+        "qty": "80.00",
+        "unit": "packs",
+        "unit_price": "246.40",
+        "amount": "19712.00",
+        "gst_rate": "18.00"
+      }
+    ],
+    "subtotal": "19712.00",
+    "cgst": "0.00",
+    "sgst": "0.00",
+    "igst": "3548.16",
+    "tax_total": "3548.16",
+    "total": "23260.16",
+    "bank": {
+      "account_no": "50200048213371",
+      "ifsc": "HDFC0001892",
+      "account_name": "Shree Ganesh Packaging Pvt Ltd"
+    },
+    "notes_on_invoice": "",
+    "field_meta": {
+      "document_type": {
+        "confidence": 1.0,
+        "evidence": "TAX INVOICE",
+        "page": 1
+      },
+      "vendor_name": {
+        "confidence": 1.0,
+        "evidence": "Shree Ganesh Packaging Pvt Ltd",
+        "page": 1
+      },
+      "vendor_gstin": {
+        "confidence": 1.0,
+        "evidence": "27AAKCS4821K1Z0",
+        "page": 1
+      },
+      "invoice_number": {
+        "confidence": 1.0,
+        "evidence": "SGP/26-27/0157",
+        "page": 1
+      },
+      "invoice_date": {
+        "confidence": 1.0,
+        "evidence": "22-Nov-2026",
+        "page": 1
+      },
+      "po_reference": {
+        "confidence": 1.0,
+        "evidence": "PO-4502",
+        "page": 1
+      },
+      "subtotal": {
+        "confidence": 1.0,
+        "evidence": "19,712.00",
+        "page": 1
+      },
+      "tax_total": {
+        "confidence": 1.0,
+        "evidence": "3,548.16",
+        "page": 1
+      },
+      "total": {
+        "confidence": 1.0,
+        "evidence": "23,260.16",
+        "page": 1
+      },
+      "bank_account_no": {
+        "confidence": 1.0,
+        "evidence": "50200048213371",
+        "page": 1
+      },
+      "bank_ifsc": {
+        "confidence": 1.0,
+        "evidence": "HDFC0001892",
+        "page": 1
+      },
+      "bill_to_gstin": {
+        "confidence": 1.0,
+        "evidence": "06AAJCA3412K1ZU",
+        "page": 1
+      }
+    }
+  }
+}

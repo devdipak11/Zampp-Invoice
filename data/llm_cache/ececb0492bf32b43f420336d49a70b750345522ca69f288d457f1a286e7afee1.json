@@ -1,0 +1,112 @@
+{
+  "_meta": {
+    "source": "bootstrap",
+    "file": "10_extra_blocked_vendor.pdf",
+    "note": "Generator ground truth. Replace with a live model reading via --live.",
+    "created_at": "2026-12-03T05:35:22+00:00"
+  },
+  "extraction": {
+    "document_type": "tax_invoice",
+    "vendor": {
+      "name": "Metro Print House",
+      "gstin": "06ACNPM4410B1Z2",
+      "address": "Plot 9, Sector 24, Faridabad, Haryana 121005",
+      "email": "metroprint@metroprint.example",
+      "phone": "+91 129 401 3388"
+    },
+    "bill_to": {
+      "name": "Acme Foods Pvt Ltd",
+      "gstin": "06AAJCA3412K1ZU"
+    },
+    "invoice_number": "MPH/26/311",
+    "invoice_date": "2026-11-20",
+    "due_date": "2026-12-20",
+    "po_reference": "PO-4560",
+    "currency": "INR",
+    "line_items": [
+      {
+        "description": "Printed product label, 75x50 mm",
+        "hsn_sac": "4821",
+        "qty": "50000.00",
+        "unit": "nos",
+        "unit_price": "0.85",
+        "amount": "42500.00",
+        "gst_rate": "18.00"
+      }
+    ],
+    "subtotal": "42500.00",
+    "cgst": "3825.00",
+    "sgst": "3825.00",
+    "igst": "0.00",
+    "tax_total": "7650.00",
+    "total": "50150.00",
+    "bank": {
+      "account_no": "0382002100045519",
+      "ifsc": "PUNB0038200",
+      "account_name": "Metro Print House"
+    },
+    "notes_on_invoice": "",
+    "field_meta": {
+      "document_type": {
+        "confidence": 1.0,
+        "evidence": "TAX INVOICE",
+        "page": 1
+      },
+      "vendor_name": {
+        "confidence": 1.0,
+        "evidence": "Metro Print House",
+        "page": 1
+      },
+      "vendor_gstin": {
+        "confidence": 1.0,
+        "evidence": "06ACNPM4410B1Z2",
+        "page": 1
+      },
+      "invoice_number": {
+        "confidence": 1.0,
+        "evidence": "MPH/26/311",
+        "page": 1
+      },
+      "invoice_date": {
+        "confidence": 1.0,
+        "evidence": "20.11.2026",
+        "page": 1
+      },
+      "po_reference": {
+        "confidence": 1.0,
+        "evidence": "PO-4560",
+        "page": 1
+      },
+      "subtotal": {
+        "confidence": 1.0,
+        "evidence": "42,500.00",
+        "page": 1
+      },
+      "tax_total": {
+        "confidence": 1.0,
+        "evidence": "7,650.00",
+        "page": 1
+      },
+      "total": {
+        "confidence": 1.0,
+        "evidence": "50,150.00",
+        "page": 1
+      },
+      "bank_account_no": {
+        "confidence": 1.0,
+        "evidence": "0382002100045519",
+        "page": 1
+      },
+      "bank_ifsc": {
+        "confidence": 1.0,
+        "evidence": "PUNB0038200",
+        "page": 1
+      },
+      "bill_to_gstin": {
+        "confidence": 1.0,
+        "evidence": "06AAJCA3412K1ZU",
+        "page": 1
+      }
+    }
+  }
+}

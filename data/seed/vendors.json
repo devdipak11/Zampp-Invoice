@@ -1,0 +1,151 @@
+[
+  {
+    "id": "V001",
+    "legal_name": "Shree Ganesh Packaging Pvt Ltd",
+    "aliases": [
+      "Shree Ganesh Packaging",
+      "SGP Packaging",
+      "Shri Ganesh Packaging"
+    ],
+    "pan": "AAKCS4821K",
+    "state_code": "27",
+    "address": "Gala 14, Sai Industrial Estate, Bhiwandi, Thane, Maharashtra 421302",
+    "bank_name": "HDFC Bank",
+    "bank_account_no": "50200048213371",
+    "ifsc": "HDFC0001892",
+    "contact_name": "Pranav Kulkarni",
+    "contact_email": "accounts@sgpackaging.example",
+    "contact_phone": "+91 22 2560 1142",
+    "status": "approved",
+    "payment_terms_days": 30,
+    "category": "goods",
+    "gstin": "27AAKCS4821K1Z0"
+  },
+  {
+    "id": "V002",
+    "legal_name": "Nimbus Cloud Services LLP",
+    "aliases": [
+      "Nimbus Cloud",
+      "Nimbus Cloud Services"
+    ],
+    "pan": "AAQFN7301M",
+    "state_code": "29",
+    "address": "4th Floor, Prestige Tech Vista, Outer Ring Road, Bengaluru, Karnataka 560103",
+    "bank_name": "ICICI Bank",
+    "bank_account_no": "004105017720",
+    "ifsc": "ICIC0000041",
+    "contact_name": "Deepa Rao",
+    "contact_email": "billing@nimbuscloud.example",
+    "contact_phone": "+91 80 4118 2200",
+    "status": "approved",
+    "payment_terms_days": 15,
+    "category": "services",
+    "gstin": "29AAQFN7301M1ZO"
+  },
+  {
+    "id": "V003",
+    "legal_name": "Kaveri Office Supplies",
+    "aliases": [
+      "Kaveri Stationers",
+      "Kaveri Office Supply"
+    ],
+    "pan": "ABMPK2219R",
+    "state_code": "33",
+    "address": "12 Oppanakara Street, Coimbatore, Tamil Nadu 641001",
+    "bank_name": "Indian Bank",
+    "bank_account_no": "6091458823",
+    "ifsc": "IDIB000C012",
+    "contact_name": "S. Karthikeyan",
+    "contact_email": "kaveri.supplies@kaverioffice.example",
+    "contact_phone": "+91 422 239 1180",
+    "status": "approved",
+    "payment_terms_days": 30,
+    "category": "goods",
+    "gstin": "33ABMPK2219R1ZA"
+  },
+  {
+    "id": "V004",
+    "legal_name": "Apex Freight & Logistics",
+    "aliases": [
+      "Apex Freight",
+      "Apex Logistics"
+    ],
+    "pan": "AAPFA5562D",
+    "state_code": "06",
+    "address": "Khasra 118, NH-48, Bilaspur Chowk, Gurugram, Haryana 122413",
+    "bank_name": "Axis Bank",
+    "bank_account_no": "918020044731562",
+    "ifsc": "UTIB0000214",
+    "contact_name": "Harpreet Sandhu",
+    "contact_email": "billing@apexfreight.example",
+    "contact_phone": "+91 124 488 6100",
+    "status": "approved",
+    "payment_terms_days": 30,
+    "category": "services",
+    "gstin": "06AAPFA5562D1ZI"
+  },
+  {
+    "id": "V005",
+    "legal_name": "Orion Electricals",
+    "aliases": [
+      "Orion Electrical",
+      "Orion Electric Co"
+    ],
+    "pan": "AADFO8813H",
+    "state_code": "07",
+    "address": "B-27, Okhla Industrial Area Phase II, New Delhi, Delhi 110020",
+    "bank_name": "Kotak Mahindra Bank",
+    "bank_account_no": "3412778190",
+    "ifsc": "KKBK0000182",
+    "contact_name": "Rohit Malhotra",
+    "contact_email": "accounts@orionelectricals.example",
+    "contact_phone": "+91 11 4105 7720",
+    "status": "approved",
+    "payment_terms_days": 45,
+    "category": "goods",
+    "gstin": "07AADFO8813H1Z6"
+  },
+  {
+    "id": "V006",
+    "legal_name": "Metro Print House",
+    "aliases": [
+      "Metro Printers",
+      "Metro Print"
+    ],
+    "pan": "ACNPM4410B",
+    "state_code": "06",
+    "address": "Plot 9, Sector 24, Faridabad, Haryana 121005",
+    "bank_name": "Punjab National Bank",
+    "bank_account_no": "0382002100045519",
+    "ifsc": "PUNB0038200",
+    "contact_name": "Vikas Mehta",
+    "contact_email": "metroprint@metroprint.example",
+    "contact_phone": "+91 129 401 3388",
+    "status": "blocked",
+    "payment_terms_days": 30,
+    "category": "goods",
+    "status_note": "Blocked 2026-09-30 after repeated quality failures and an open GST compliance query.",
+    "gstin": "06ACNPM4410B1Z2"
+  },
+  {
+    "id": "V007",
+    "legal_name": "Aravali Hygiene Products Pvt Ltd",
+    "aliases": [
+      "Aravali Hygiene",
+      "Aravali Hygiene Products"
+    ],
+    "pan": "AAHCA6620L",
+    "state_code": "06",
+    "address": "Plot 61, Phase 1, Industrial Model Township, Rewari, Haryana 123401",
+    "bank_name": "State Bank of India",
+    "bank_account_no": "38817265409",
+    "ifsc": "SBIN0004120",
+    "contact_name": "Neha Yadav",
+    "contact_email": "finance@aravalihygiene.example",
+    "contact_phone": "+91 1274 250 611",
+    "status": "approved",
+    "payment_terms_days": 30,
+    "category": "goods",
+    "gstin": "06AAHCA6620L1ZM"
+  }
+]

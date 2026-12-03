@@ -1,0 +1,107 @@
+[
+  {
+    "grn_id": "GRN-7710",
+    "po_number": "PO-4488",
+    "line_no": 1,
+    "qty_received": "2000",
+    "received_date": "2026-07-20"
+  },
+  {
+    "grn_id": "GRN-7801",
+    "po_number": "PO-4501",
+    "line_no": 1,
+    "qty_received": "2000",
+    "received_date": "2026-11-04"
+  },
+  {
+    "grn_id": "GRN-7801",
+    "po_number": "PO-4501",
+    "line_no": 2,
+    "qty_received": "500",
+    "received_date": "2026-11-04"
+  },
+  {
+    "grn_id": "GRN-7801",
+    "po_number": "PO-4501",
+    "line_no": 3,
+    "qty_received": "120",
+    "received_date": "2026-11-04"
+  },
+  {
+    "grn_id": "GRN-7815",
+    "po_number": "PO-4502",
+    "line_no": 1,
+    "qty_received": "80",
+    "received_date": "2026-11-12"
+  },
+  {
+    "grn_id": "GRN-7790",
+    "po_number": "PO-4530",
+    "line_no": 1,
+    "qty_received": "40",
+    "received_date": "2026-10-03"
+  },
+  {
+    "grn_id": "GRN-7812",
+    "po_number": "PO-4533",
+    "line_no": 1,
+    "qty_received": "60",
+    "received_date": "2026-11-10"
+  },
+  {
+    "grn_id": "GRN-7812",
+    "po_number": "PO-4533",
+    "line_no": 2,
+    "qty_received": "25",
+    "received_date": "2026-11-10"
+  },
+  {
+    "grn_id": "GRN-7812",
+    "po_number": "PO-4533",
+    "line_no": 3,
+    "qty_received": "50",
+    "received_date": "2026-11-10"
+  },
+  {
+    "grn_id": "GRN-7799",
+    "po_number": "PO-4540",
+    "line_no": 1,
+    "qty_received": "60",
+    "received_date": "2026-11-02"
+  },
+  {
+    "grn_id": "GRN-7799",
+    "po_number": "PO-4540",
+    "line_no": 2,
+    "qty_received": "40",
+    "received_date": "2026-11-02"
+  },
+  {
+    "grn_id": "GRN-7799",
+    "po_number": "PO-4540",
+    "line_no": 3,
+    "qty_received": "5",
+    "received_date": "2026-11-02"
+  },
+  {
+    "grn_id": "GRN-7804",
+    "po_number": "PO-4550",
+    "line_no": 1,
+    "qty_received": "80",
+    "received_date": "2026-11-06"
+  },
+  {
+    "grn_id": "GRN-7804",
+    "po_number": "PO-4550",
+    "line_no": 2,
+    "qty_received": "200",
+    "received_date": "2026-11-06"
+  },
+  {
+    "grn_id": "GRN-7766",
+    "po_number": "PO-4560",
+    "line_no": 1,
+    "qty_received": "50000",
+    "received_date": "2026-09-19"
+  }
+]

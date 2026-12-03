@@ -1,0 +1,165 @@
+{
+  "order_note": "Run in numeric order after a reset; 04 depends on 03 and 06 depends on 01.",
+  "scenarios": [
+    {
+      "file": "01_happy_shree_ganesh_PO4501.pdf",
+      "scenario": "01",
+      "group": "headline",
+      "title": "Happy path — packaging supplier",
+      "description": "Clean text PDF quoting PO-4501. Three lines match the PO and the goods receipt; IGST 18%.",
+      "expected_decision": "AUTO_APPROVED",
+      "expected_reasons": [],
+      "vendor_id": "V001",
+      "scanned": false,
+      "template": "A"
+    },
+    {
+      "file": "02_happy_nimbus_saas_PO4510.pdf",
+      "scenario": "02",
+      "group": "headline",
+      "title": "Happy path — cloud services",
+      "description": "Services invoice in a different layout. Two-way match against PO-4510 (no goods receipt for services).",
+      "expected_decision": "AUTO_APPROVED",
+      "expected_reasons": [],
+      "vendor_id": "V002",
+      "scanned": false,
+      "template": "B"
+    },
+    {
+      "file": "03_ec1a_apex_split_1of2_PO4520.pdf",
+      "scenario": "03",
+      "group": "headline",
+      "title": "EC1a — split billing, first invoice",
+      "description": "Freight vendor bills 12 of 20 trips (60%) against blanket PO-4520.",
+      "expected_decision": "AUTO_APPROVED",
+      "expected_reasons": [],
+      "vendor_id": "V004",
+      "scanned": false,
+      "template": "C"
+    },
+    {
+      "file": "04_ec1b_apex_split_2of2_PO4520.pdf",
+      "scenario": "04",
+      "group": "headline",
+      "title": "EC1b — split billing, second invoice",
+      "description": "Same PO, 11 more trips. Together the two invoices bill 115% of PO-4520.",
+      "expected_decision": "NEEDS_REVIEW",
+      "expected_reasons": [
+        "R-PO-04"
+      ],
+      "vendor_id": "V004",
+      "scanned": false,
+      "template": "C"
+    },
+    {
+      "file": "05_ec2_kaveri_scanned_no_po.pdf",
+      "scenario": "05",
+      "group": "headline",
+      "title": "EC2 — phone-scanned, no PO quoted",
+      "description": "Skewed scan from a small supplier. No PO number and one bundled line; the vendor has three open POs.",
+      "expected_decision": "NEEDS_REVIEW",
+      "expected_reasons": [
+        "R-PO-05"
+      ],
+      "vendor_id": "V003",
+      "scanned": true,
+      "template": "D"
+    },
+    {
+      "file": "06_ec3_shree_ganesh_resent_scan.pdf",
+      "scenario": "06",
+      "group": "headline",
+      "title": "EC3 — resent as a scan",
+      "description": "The invoice from scenario 01, printed, stamped and re-scanned, with the number written SGP-26-27-142.",
+      "expected_decision": "REJECTED",
+      "expected_reasons": [
+        "R-DUP-02"
+      ],
+      "vendor_id": "V001",
+      "scanned": true,
+      "template": "A"
+    },
+    {
+      "file": "07_ec4_orion_new_bank.pdf",
+      "scenario": "07",
+      "group": "headline",
+      "title": "EC4 — changed bank details",
+      "description": "Everything matches PO-4540 and its receipt, but the bank account differs from the one on file.",
+      "expected_decision": "NEEDS_REVIEW",
+      "expected_reasons": [
+        "R-VEN-03"
+      ],
+      "vendor_id": "V005",
+      "scanned": false,
+      "template": "B"
+    },
+    {
+      "file": "08_extra_missing_invoice_no.pdf",
+      "scenario": "08",
+      "group": "extra",
+      "title": "Missing invoice number and date",
+      "description": "Services invoice with no invoice number and no invoice date.",
+      "expected_decision": "NEEDS_INFO",
+      "expected_reasons": [
+        "R-EXT-01"
+      ],
+      "vendor_id": "V002",
+      "scanned": false,
+      "template": "B"
+    },
+    {
+      "file": "09_extra_wrong_tax_type.pdf",
+      "scenario": "09",
+      "group": "extra",
+      "title": "Wrong GST type",
+      "description": "Haryana supplier billing a Haryana buyer charges IGST instead of CGST + SGST.",
+      "expected_decision": "NEEDS_REVIEW",
+      "expected_reasons": [
+        "R-GST-02"
+      ],
+      "vendor_id": "V007",
+      "scanned": false,
+      "template": "A"
+    },
+    {
+      "file": "10_extra_blocked_vendor.pdf",
+      "scenario": "10",
+      "group": "extra",
+      "title": "Blocked vendor",
+      "description": "Invoice from Metro Print House, a vendor blocked in the vendor master.",
+      "expected_decision": "REJECTED",
+      "expected_reasons": [
+        "R-VEN-02"
+      ],
+      "vendor_id": "V006",
+      "scanned": false,
+      "template": "D"
+    },
+    {
+      "file": "11_extra_proforma.pdf",
+      "scenario": "11",
+      "group": "extra",
+      "title": "Proforma, not a tax invoice",
+      "description": "Document titled 'Proforma Invoice' for cable trays, sent before dispatch.",
+      "expected_decision": "REJECTED",
+      "expected_reasons": [
+        "R-DOC-01"
+      ],
+      "vendor_id": "V005",
+      "scanned": false,
+      "template": "B"
+    },
+    {
+      "file": "12_extra_price_variance_ok.pdf",
+      "scenario": "12",
+      "group": "extra",
+      "title": "Small price variance, within tolerance",
+      "description": "Unit price Rs 0.40 above PO-4502 (0.16%); bills the 80 packs actually received.",
+      "expected_decision": "AUTO_APPROVED",
+      "expected_reasons": [],
+      "vendor_id": "V001",
+      "scanned": false,
+      "template": "A"
+    }
+  ]
+}
